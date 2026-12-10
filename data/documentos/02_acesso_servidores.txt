@@ -1,0 +1,78 @@
+
+PROCEDIMENTO DE SOLICITACAO DE ACESSO A SERVIDORES
+
+EMPRESA: Prestadora de Servicos de Tecnologia
+CATEGORIA: Infraestrutura
+VERSAO: 1.0
+
+1. OBJETIVO
+
+Definir as regras para solicitacao, aprovacao e concessao
+de acesso aos ambientes tecnologicos da organizacao.
+
+2. AMBIENTES DISPONIVEIS
+
+DESENVOLVIMENTO:
+Ambiente utilizado pelos desenvolvedores para implementar
+e testar funcionalidades durante o desenvolvimento.
+
+HOMOLOGACAO:
+Ambiente utilizado para validar funcionalidades antes
+da disponibilizacao em producao.
+
+PRODUCAO:
+Ambiente que contem os sistemas e servicos utilizados
+nas operacoes reais.
+
+3. COMO SOLICITAR ACESSO
+
+O colaborador devera abrir uma solicitacao no portal
+interno Central de Servicos.
+
+A solicitacao devera conter:
+
+- Nome do colaborador.
+- Departamento.
+- Servidor ou sistema desejado.
+- Ambiente solicitado.
+- Nivel de permissao necessario.
+- Justificativa para o acesso.
+- Periodo de utilizacao, quando temporario.
+
+4. PROCESSO DE APROVACAO
+
+As solicitacoes deverao passar pela aprovacao do gestor
+responsavel pelo colaborador e do responsavel pelo sistema.
+
+A equipe de infraestrutura somente podera liberar o acesso
+apos a aprovacao necessaria.
+
+5. REGRAS PARA ACESSO A PRODUCAO
+
+O acesso ao ambiente de producao possui restricoes adicionais.
+
+Devera existir justificativa operacional, aprovacao especifica
+do responsavel pelo sistema e permissao compativel com
+a atividade que sera executada.
+
+O acesso nao sera liberado automaticamente.
+
+6. SEGURANCA
+
+Cada colaborador devera utilizar suas proprias credenciais.
+
+E proibido compartilhar contas, senhas ou tokens de acesso.
+
+Sempre que disponivel, devera ser utilizada autenticacao
+multifator.
+
+As permissoes deverao seguir o principio do menor privilegio,
+limitando o acesso ao necessario para cada atividade.
+
+7. REVOGACAO DE ACESSO
+
+Os acessos deverao ser revisados quando ocorrer mudanca
+de funcao, departamento ou encerramento do vinculo profissional.
+
+Acessos temporarios deverao ser encerrados ao final
+do periodo autorizado.

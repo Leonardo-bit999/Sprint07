@@ -1,0 +1,78 @@
+
+POLITICA DE SEGURANCA DA INFORMACAO
+
+EMPRESA: Prestadora de Servicos de Tecnologia
+CATEGORIA: Seguranca e Governanca
+VERSAO: 1.0
+
+1. OBJETIVO
+
+Estabelecer diretrizes para proteger informacoes,
+sistemas, equipamentos e recursos tecnologicos
+utilizados pelos colaboradores.
+
+2. CONTROLE DE ACESSO
+
+O acesso aos sistemas devera ser concedido de acordo
+com as responsabilidades de cada colaborador.
+
+Cada usuario devera utilizar suas proprias credenciais.
+
+O compartilhamento de contas e senhas e proibido.
+
+3. SENHAS E AUTENTICACAO
+
+As senhas deverao ser mantidas em sigilo.
+
+Sempre que disponivel, devera ser habilitada a autenticacao
+multifator.
+
+Credenciais suspeitas de comprometimento deverao ser
+comunicadas imediatamente ao suporte ou a seguranca.
+
+4. PROTECAO DE INFORMACOES
+
+Documentos corporativos deverao ser armazenados
+nos ambientes autorizados pela organizacao.
+
+E proibido compartilhar informacoes confidenciais
+com pessoas sem autorizacao.
+
+Dados de clientes deverao ser tratados conforme
+as regras de protecao de dados aplicaveis.
+
+5. USO DE INTELIGENCIA ARTIFICIAL
+
+O envio de informacoes confidenciais, credenciais,
+dados pessoais ou documentos restritos para ferramentas
+publicas de inteligencia artificial nao e permitido
+sem autorizacao formal da organizacao.
+
+As ferramentas de IA deverao ser utilizadas respeitando
+as politicas internas de seguranca e privacidade.
+
+6. EQUIPAMENTOS CORPORATIVOS
+
+Os equipamentos fornecidos pela organizacao deverao
+ser utilizados de maneira adequada e protegidos contra
+acesso indevido.
+
+Os colaboradores deverao bloquear suas estacoes
+de trabalho quando se ausentarem.
+
+7. COMUNICACAO DE INCIDENTES
+
+Qualquer suspeita de vazamento de dados, perda de
+equipamentos, acesso nao autorizado ou comprometimento
+de credenciais devera ser comunicada imediatamente
+ao responsavel pela seguranca da informacao.
+
+8. RESPONSABILIDADES
+
+Todos os colaboradores deverao cumprir esta politica.
+
+Os gestores deverao orientar suas equipes.
+
+A equipe de seguranca da informacao sera responsavel
+por orientar, avaliar e acompanhar incidentes relacionados
+a protecao das informacoes.

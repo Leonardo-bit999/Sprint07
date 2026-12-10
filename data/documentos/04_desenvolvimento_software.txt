@@ -1,0 +1,86 @@
+
+POLITICA DE DESENVOLVIMENTO E PUBLICACAO DE SOFTWARE
+
+EMPRESA: Prestadora de Servicos de Tecnologia
+CATEGORIA: Desenvolvimento de Sistemas
+VERSAO: 1.0
+
+1. OBJETIVO
+
+Definir boas praticas para desenvolvimento, revisao,
+testes e publicacao de sistemas desenvolvidos pela organizacao.
+
+2. CONTROLE DE ALTERACOES
+
+Toda alteracao devera estar associada a uma tarefa,
+solicitacao ou chamado registrado.
+
+O desenvolvedor devera utilizar o sistema de controle
+de versao adotado pela equipe.
+
+3. REVISAO DE CODIGO
+
+Alteracoes deverao ser disponibilizadas para revisao
+por meio de uma solicitacao de integracao de codigo,
+conhecida como Pull Request.
+
+Pelo menos um profissional da equipe devera revisar
+as alteracoes antes da integracao.
+
+A revisao devera observar:
+
+- Qualidade e legibilidade do codigo.
+- Possiveis falhas.
+- Padroes estabelecidos pela equipe.
+- Seguranca.
+- Impacto sobre funcionalidades existentes.
+
+4. TESTES
+
+As alteracoes deverao passar pelos testes aplicaveis
+antes de serem disponibilizadas.
+
+Poderao ser utilizados:
+
+- Testes unitarios.
+- Testes de integracao.
+- Testes funcionais.
+- Testes de regressao.
+
+Falhas identificadas deverao ser corrigidas antes
+da publicacao.
+
+5. PUBLICACAO
+
+Novas versoes deverao ser validadas no ambiente
+de homologacao antes da disponibilizacao em producao.
+
+A publicacao em producao devera possuir autorizacao
+do responsavel pela mudanca.
+
+6. PLANO DE REVERSAO
+
+Alteracoes que provoquem falhas relevantes deverao
+ser avaliadas pela equipe responsavel.
+
+Quando necessario, devera ser executado um procedimento
+de reversao para uma versao estavel anterior.
+
+7. SEGURANCA DO CODIGO
+
+E proibido armazenar senhas, tokens, chaves privadas
+ou credenciais diretamente no codigo-fonte.
+
+Informacoes sensiveis deverao ser armazenadas por meio
+de mecanismos apropriados de gerenciamento de segredos.
+
+8. RESPONSABILIDADES
+
+Os desenvolvedores deverao seguir os padroes tecnicos
+e documentar alteracoes relevantes.
+
+Os revisores deverao verificar a qualidade e a seguranca
+das modificacoes.
+
+Os responsaveis pela publicacao deverao garantir que
+as aprovacoes necessarias foram realizadas.

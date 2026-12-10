@@ -1,0 +1,70 @@
+
+PROCEDIMENTO DE ABERTURA E CLASSIFICACAO DE CHAMADOS
+
+EMPRESA: Prestadora de Servicos de Tecnologia
+CATEGORIA: Suporte Tecnico
+VERSAO: 1.0
+
+1. OBJETIVO
+
+Estabelecer o procedimento para abertura, classificacao e
+acompanhamento de chamados tecnicos realizados pelos colaboradores.
+
+2. CANAL DE ATENDIMENTO
+
+Todas as solicitacoes devem ser registradas por meio do
+portal interno Central de Servicos.
+
+Solicitacoes realizadas informalmente por mensagens ou conversas
+nao substituem o registro oficial do chamado.
+
+3. INFORMACOES OBRIGATORIAS
+
+Ao abrir um chamado, o colaborador devera informar:
+
+- Nome do solicitante.
+- Departamento.
+- Equipamento ou sistema afetado.
+- Descricao detalhada do problema.
+- Data e horario da ocorrencia.
+- Impacto causado pela falha.
+- Evidencias disponiveis, como capturas de tela.
+
+4. CLASSIFICACAO DE PRIORIDADE
+
+PRIORIDADE CRITICA:
+Indisponibilidade de um servico essencial que afeta diversos
+usuarios ou incidente com potencial impacto de seguranca.
+
+PRIORIDADE ALTA:
+Falha que compromete uma funcionalidade importante e afeta
+um grupo de usuarios.
+
+PRIORIDADE MEDIA:
+Problema com impacto limitado, mas que prejudica alguma
+atividade operacional. Existe uma alternativa temporaria.
+
+PRIORIDADE BAIXA:
+Duvidas, solicitacoes simples ou problemas sem impacto
+significativo nas atividades.
+
+5. TRATAMENTO
+
+A equipe de suporte devera analisar o chamado, validar a
+prioridade e direcionar a solicitacao ao setor responsavel.
+
+Caso o problema nao possa ser resolvido pelo suporte inicial,
+devera ser encaminhado a equipe especializada.
+
+6. SEGURANCA
+
+O colaborador nunca devera informar senhas, tokens de
+autenticacao ou chaves privadas na descricao de um chamado.
+
+7. RESPONSABILIDADES
+
+O solicitante devera fornecer informacoes corretas e acompanhar
+o andamento da solicitacao.
+
+A equipe de suporte sera responsavel pela classificacao,
+atualizacao e encaminhamento do chamado.

@@ -1,0 +1,79 @@
+
+PROCEDIMENTO DE GERENCIAMENTO DE INCIDENTES EM PRODUCAO
+
+EMPRESA: Prestadora de Servicos de Tecnologia
+CATEGORIA: Infraestrutura e Suporte
+VERSAO: 1.0
+
+1. OBJETIVO
+
+Estabelecer orientacoes para identificar, registrar,
+comunicar e tratar incidentes que afetem sistemas
+em ambiente de producao.
+
+2. IDENTIFICACAO DO INCIDENTE
+
+Um incidente ocorre quando uma falha inesperada
+compromete a disponibilidade, integridade ou funcionamento
+de um sistema ou servico.
+
+Exemplos:
+
+- Sistema indisponivel.
+- Erros durante operacoes importantes.
+- Lentidao anormal.
+- Falha de integracao entre sistemas.
+- Suspeita de acesso nao autorizado.
+- Indisponibilidade de banco de dados.
+
+3. REGISTRO
+
+O colaborador devera registrar um chamado contendo:
+
+- Sistema afetado.
+- Data e horario da ocorrencia.
+- Descricao do problema.
+- Usuarios ou setores afetados.
+- Mensagens de erro.
+- Evidencias disponiveis.
+
+4. CLASSIFICACAO
+
+Incidentes criticos envolvem indisponibilidade de servicos
+essenciais ou suspeita de comprometimento de seguranca.
+
+Incidentes altos comprometem funcionalidades importantes.
+
+Incidentes medios possuem impacto limitado e podem ter
+alternativas temporarias.
+
+Incidentes baixos possuem impacto reduzido.
+
+5. TRATAMENTO
+
+A equipe responsavel devera analisar o incidente e identificar
+a origem do problema.
+
+Acoes corretivas no ambiente de producao somente poderao
+ser realizadas por profissionais autorizados.
+
+Nao devem ser realizadas alteracoes sem autorizacao
+e sem os procedimentos de controle de mudanca aplicaveis.
+
+6. INCIDENTES DE SEGURANCA
+
+Suspeitas de vazamento de dados, acesso indevido ou
+comprometimento de credenciais deverao ser comunicadas
+imediatamente ao responsavel pela seguranca da informacao.
+
+O colaborador nao devera tentar investigar ou corrigir
+individualmente um incidente de seguranca sem autorizacao.
+
+7. ENCERRAMENTO
+
+O incidente podera ser encerrado depois que a equipe
+responsavel confirmar a recuperacao do servico e registrar
+as acoes realizadas.
+
+Quando necessario, devera ser elaborado um relatorio
+com a causa identificada e medidas preventivas.
