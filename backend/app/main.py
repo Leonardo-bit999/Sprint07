@@ -1,28 +1,48 @@
+
 from fastapi import FastAPI
 
-# Inicialização da aplicação
+from backend.app.schemas.chat import ChatRequest, ChatResponse
+
+
 app = FastAPI(
     title="Assistente Inteligente Corporativo",
     description="API para atendimento interno utilizando Inteligência Artificial.",
-    version="0.1.0",
+    version="0.2.0"
 )
 
 
-# Rota principal
 @app.get("/", tags=["Início"])
 async def home():
     return {
         "message": "Assistente Inteligente Corporativo",
         "status": "online",
-        "documentation": "/docs",
+        "documentation": "/docs"
     }
 
 
-# Rota de monitoramento
 @app.get("/health", tags=["Monitoramento"])
 async def health_check():
     return {
         "status": "healthy",
         "service": "assistente-inteligente",
-        "version": "0.1.0",
+        "version": "0.2.0"
     }
+
+
+@app.post(
+    "/chat",
+    response_model=ChatResponse,
+    tags=["Atendimento"]
+)
+async def create_chat(request: ChatRequest):
+
+    return ChatResponse(
+        status="received",
+        message=(
+            "Pergunta recebida com sucesso. "
+            "A integração com o modelo de IA será adicionada "
+            "nas próximas etapas."
+        ),
+        question=request.question,
+        session_id=request.session_id
+    )
